@@ -30,6 +30,8 @@ Showcase repositories: documentation and screenshots only, the source code is ke
 ## Education and courses
 
 - B.Sc. in Software Engineering, Unopar Anhanguera (2024 to June 2027)
+- SQL Database from Zero to Advanced + Real Projects (Udemy, 8 h, Oct 2024)
+- Administering Databases (Fundação Bradesco, 15 h, Oct 2025)
 - Python Programming – Basic (Fundação Bradesco, 18 h) · Data Analysis with Python (40 h) · Data Structures in Python (10 h)
 - Artificial Intelligence (UNIASSELVI, 10 h) · IT Systems Projects (Fundação Bradesco, 15 h)
 - Claude AI: From Zero to Advanced (Udemy, 3.5 h, Dec 2026)
@@ -41,3 +43,4 @@ Strengthening Python, SQL, testing and architecture, and learning more about AI 
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/andrewgarcez)
+
