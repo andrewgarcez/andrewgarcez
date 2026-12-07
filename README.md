@@ -1,8 +1,8 @@
 # Hi, I'm Andrew 👋
 
-**Software Engineering student** (graduating June 2027) focused on **applied AI, Claude Code, Python and automation**, with hands-on **ERP Senior and NF-e** experience from a fiscal and administrative routine.
+**Software Engineering student** (graduating June 2027) focused on **applied AI, Claude Code, Python and automation**. Currently working in administrative routines, with day-to-day use of **ERP Senior**.
 
-🇧🇷 *Estudante de Engenharia de Software (formatura em junho/2027). Foco em IA aplicada, Claude Code, Python, SQL e automação, com experiência prática em ERP Senior e NF-e. Gosto de transformar rotinas manuais em ferramentas locais, testadas e bem documentadas.*
+🇧🇷 *Estudante de Engenharia de Software (formatura em junho/2027). Foco em IA aplicada, Claude Code, Python, SQL e automação. Trabalho com rotinas administrativas e uso o ERP Senior no dia a dia. Gosto de transformar tarefas manuais em ferramentas locais, testadas e bem documentadas.*
 
 ---
 
@@ -24,8 +24,8 @@ Showcase repositories: documentation and screenshots only, the source code is ke
 - **Languages:** Python (main), SQL (SQLite in my projects), HTML/CSS and JavaScript (basics)
 - **Tools:** Streamlit, SQLite, FFmpeg, Pillow, pytest, Git/GitHub
 - **Practices I use:** modular code (UI separated from business rules), automated tests, documentation, backups
-- **Business background:** ERP Senior, NF-e issuance and validation, administrative and fiscal operations
-- **Languages (human):** Portuguese (native), English (intermediate)
+- **Business background:** ERP Senior and administrative operations
+- - **Languages (human):** Portuguese (native), English (intermediate)
 
 ## Education and courses
 
