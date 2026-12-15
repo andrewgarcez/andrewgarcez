@@ -21,20 +21,20 @@ Showcase repositories: documentation and screenshots only, the source code is ke
 ## Skills
 
 - **Applied AI:** Claude Code and AI-assisted development; local tools with human approval steps
-- **Languages:** Python (main), SQL (SQLite in my projects), HTML/CSS and JavaScript (basics)
-- **Tools:** Streamlit, SQLite, FFmpeg, Pillow, pytest, Git/GitHub
+- **Languages:** Python (main), SQL (SQLite in my projects), HTML5/CSS3 and JavaScript (fundamentals)
+- **Tools:** Streamlit, SQLite, FFmpeg, Pillow, OpenCV, pytest, Git/GitHub
 - **Practices I use:** modular code (UI separated from business rules), automated tests, documentation, backups
 - **Business background:** ERP Senior and administrative operations
-- - **Languages (human):** Portuguese (native), English (intermediate)
+- **Languages (human):** Portuguese (native), English (intermediate)
 
 ## Education and courses
 
 - B.Sc. in Software Engineering, Unopar Anhanguera (2024 to June 2027)
-- SQL Database from Zero to Advanced + Real Projects (Udemy, 8 h, Oct 2024)
-- Administering Databases (Fundação Bradesco, 15 h, Oct 2025)
-- Python Programming – Basic (Fundação Bradesco, 18 h) · Data Analysis with Python (40 h) · Data Structures in Python (10 h)
-- Artificial Intelligence (UNIASSELVI, 10 h) · IT Systems Projects (Fundação Bradesco, 15 h)
-- Claude AI: From Zero to Advanced (Udemy, 3.5 h, Dec 2026)
+- Python: Complete Python from Zero to Advanced + Real Projects (Udemy, 26.5 h, Jan 2025) · Python Programming - Basic (Fundação Bradesco, 18 h) · Data Analysis with Python (40 h) · Data Structures in Python (10 h)
+- Data and databases: Data Engineering with Python and SQL/NoSQL Databases (Udemy, 37 h, Oct 2024) · SQL Database from Zero to Advanced + Real Projects (Udemy, 8 h) · Administering Databases (Fundação Bradesco, 15 h, Oct 2025)
+- Web: Web Frontend Fundamentals, HTML5, CSS3 and JavaScript + 10 Projects (Udemy, 132.5 h, Dec 2026)
+- AI: Claude AI: From Zero to Advanced (Udemy, 3.5 h, Dec 2026) · Artificial Intelligence (UNIASSELVI, 10 h) · Chatbots (UNIASSELVI, 10 h)
+- Software engineering: IT Systems Projects (Fundação Bradesco, 15 h) · Career Acceleration extension project, Software Engineering (Unopar, 40 h)
 
 ## Currently
 
@@ -43,4 +43,3 @@ Strengthening Python, SQL, testing and architecture, and learning more about AI 
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/andrewgarcez)
-
